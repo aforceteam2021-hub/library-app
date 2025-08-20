@@ -1,0 +1,37 @@
+#ifndef BOOK_H
+#define BOOK_H
+
+#include <iostream>
+#include <string>
+#include <ctime>
+#include <iomanip>
+#include <algorithm>
+
+class Book {
+private:
+    std::string title;
+    std::string author;
+    std::string isbn;
+    bool available;
+    std::string dateAdded; // Keeping it simple as string (YYYY-MM-DD)
+
+public:
+    // Constructor
+    Book(std::string t = "", std::string a = "", std::string i = "", std::string d = "")
+#include <iostream>
+Enter ISBN of the book to borrow (or '0' to exit): 
+9780141036144
+Book borrowed successfully:
+Title: 1984
+Author: George Orwell
+ISBN: 9780141036144
+Available: No
+Date Added: 2019-06-05
+-----------------------------
+Enter ISBN of the book to borrow (or '0' to exit): 
+9780141036144
+Book is currently not available.
+Enter ISBN of the book to borrow (or '0' to exit): 
+0
+Exiting program.
+
